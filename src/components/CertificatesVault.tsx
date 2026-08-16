@@ -17,9 +17,9 @@ export const CertificatesVault: React.FC<CertificatesVaultProps> = ({ onSelectCe
       : CERTIFICATES.filter((c) => c.category === selectedCategory);
 
   return (
-    <section className="py-12 sm:py-20 px-4 sm:px-8 lg:px-12 max-w-[1600px] w-full mx-auto relative">
+    <section className="py-6 sm:py-10 px-4 sm:px-8 lg:px-12 max-w-[1600px] w-full mx-auto relative">
       {/* Section Header */}
-      <div className="text-center max-w-3xl mx-auto mb-14">
+      <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cocoa-100 dark:bg-cocoa-900/60 border border-cocoa-200 dark:border-cocoa-800 text-cocoa-800 dark:text-amber-400 text-xs font-mono mb-4 font-semibold">
           <ShieldCheck className="w-4 h-4" />
           <span>VERIFIED CREDENTIALS &amp; ACCREDITATIONS</span>
@@ -33,7 +33,7 @@ export const CertificatesVault: React.FC<CertificatesVaultProps> = ({ onSelectCe
       </div>
 
       {/* Category Filters */}
-      <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
+      <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
         {categories.map((cat) => (
           <button
             key={cat}

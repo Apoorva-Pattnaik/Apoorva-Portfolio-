@@ -68,7 +68,7 @@ export const App: React.FC = () => {
       />
 
       {/* Main Multi-Page View Container */}
-      <main className="relative z-10 min-h-[75vh] w-full pb-12">
+      <main className="relative z-10 w-full pt-20 sm:pt-24 pb-8 sm:pb-12">
         {activeTab === 'hero' && (
           <Hero
             setActiveTab={setActiveTab}

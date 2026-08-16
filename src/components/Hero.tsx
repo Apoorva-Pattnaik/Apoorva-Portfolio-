@@ -19,7 +19,7 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ setActiveTab, onOpenResume }) => {
   return (
-    <section className="relative min-h-[85vh] flex flex-col justify-center pt-24 sm:pt-28 pb-12 sm:pb-16 px-4 sm:px-8 lg:px-12 overflow-hidden w-full">
+    <section className="relative flex flex-col justify-center py-6 sm:py-10 px-4 sm:px-8 lg:px-12 overflow-hidden w-full">
       <div className="w-full max-w-[1500px] mx-auto relative z-10 my-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           

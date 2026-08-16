@@ -35,9 +35,9 @@ export const About: React.FC = () => {
   ];
 
   return (
-    <section className="py-12 sm:py-20 px-4 sm:px-8 lg:px-12 max-w-[1600px] w-full mx-auto relative">
+    <section className="py-6 sm:py-10 px-4 sm:px-8 lg:px-12 max-w-[1600px] w-full mx-auto relative">
       {/* Section Header */}
-      <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
+      <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cocoa-100 dark:bg-cocoa-900/60 border border-cocoa-200 dark:border-cocoa-800 text-cocoa-800 dark:text-amber-400 text-xs font-mono mb-4 font-semibold">
           <User className="w-3.5 h-3.5" />
           <span>IDENTITY &amp; PHILOSOPHY</span>
@@ -50,7 +50,7 @@ export const About: React.FC = () => {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 mb-12 sm:mb-16">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8">
         {/* Left Column: Personal Narrative + Photo */}
         <div className="lg:col-span-7 space-y-6">
           <div className="glass-panel p-5 sm:p-8 rounded-3xl border border-cocoa-200 dark:border-cocoa-800 relative overflow-hidden">
