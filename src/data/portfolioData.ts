@@ -6,7 +6,7 @@ export const PERSONAL_INFO = {
   tagline: "Building high-accuracy deep learning systems and real-time edge AI solutions for healthcare and computer vision.",
   bio: "Computer Science and Engineering student at Centurion University with a passion for Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, and UI/UX Design. Published IEEE researcher specialized in real-time edge AI inference on low-power devices like Raspberry Pi 5.",
   email: "pattnaik.apoorva21@gmail.com",
-  phone: "+91-768490543",
+  phone: "+91-6372130186",
   location: "Odisha, India",
   linkedin: "https://www.linkedin.com/in/apoorva-pattnaik/",
   github: "https://github.com/Apoorva-Pattnaik",
